@@ -1,0 +1,152 @@
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Team Miguel — Internal Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <!-- Shopify logo (replace if you have a local copy) -->
+      <img src="https://cdn.worldvectorlogo.com/logos/shopify.svg" alt="Shopify" class="shopify-logo"/>
+      <h1>Team Miguel</h1>
+    </div>
+
+    <nav class="nav">
+      <div class="nav-item" id="teamToggle">Team members ▾</div>
+      <div class="team-dropdown" id="teamDropdown" aria-hidden="true">
+        <!-- sample team members (click opens Slack) -->
+        <a href="https://shopify.enterprise.slack.com/archives/D09CZ1XG1QX">Jil Navinkumar Mehta</a>
+        <a href="https://shopify.enterprise.slack.com/archives/D09EQ6U4REF">Sabrina A</a>
+        <a href="https://shopify.enterprise.slack.com/archives/D09EU3HPR9C">Eddie Singh</a>
+        <a href="https://shopify.enterprise.slack.com/archives/D09EYFQDNNQ">Carlee Mascola</a>
+        <a href="https://shopify.enterprise.slack.com/archives/D09F7NJSS2V">Hisham Ahmed</a>
+        <a href="https://shopify.enterprise.slack.com/archives/D09EYFST9KN">Manav Patel</a>
+        <a href="https://shopify.enterprise.slack.com/archives/D09EE25PLTZ">Maneesha K Martin</a>
+        <a href="https://shopify.enterprise.slack.com/archives/D09FM2989QQ">Alex Filimonov</a>
+        <a href="https://shopify.enterprise.slack.com/archives/D09EQ7595S7">Ishnoor Bajaj</a>
+        <a href="https://shopify.enterprise.slack.com/team/U09A0C7A7TN">Jaskaran Warraich</a>
+        <a href="https://shopify.enterprise.slack.com/team/U098Q057S2F">Nav Sharma</a>
+
+        <hr/>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="panel" id="team-chats">
+      <h2>1) Team chats</h2>
+      <p>Primary chat location for the team. Chats from All team members.</p>
+      <div class="quick-add">
+        <button id="addItemBtn">+ Add</button>
+        <button id="deleteItemBtn">🗑 Delete</button>
+      </div>
+      <ul id="itemList"></ul>
+      
+    </section>
+
+    <section class="panel" id="top-conversations">
+      <h2>2) Top conversations</h2>
+      <p>Useful Google Docs and conversation write-ups. Click to open.</p>
+      <ul id="docsList">
+        <li>
+          <div class="conversation-box">
+            <a href="https://docs.google.com/document/d/1Ml3EE4O341-v-3vfy5OvVwpWxf3mOPA5l1QMUwk0flU/edit?tab=t.0" target="_blank" rel="noopener">Conversation 1</a>
+          </div>
+        </li>
+        <li>
+          <div class="conversation-box">
+            <a href="https://docs.google.com/document/d/1RUgq8dhBF6gG2FeXTe_gUWnu5mapSxPK73BMHF7I4Go/edit?tab=t.0" target="_blank" rel="noopener">Conversation 2</a>
+          </div>
+        </li>
+        <li>
+          <div class="conversation-box">
+            <a href="https://docs.google.com/document/d/1theSSrrawM6jt1JlXFSsXFDBnB1kg_PD8zkfzRQOgA8/edit?tab=t.0" target="_blank" rel="noopener">Conversation 3</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="panel" id="miguel-videos">
+      <h2>3) Videos shared by Miguel</h2>
+      <p>Screen recording walk throughs.</p>
+     
+    <div class="quick-add">
+      <button id="addVideoBtn">+ Add Video</button>
+      <button id="deleteVideoBtn">🗑 Delete Video</button>
+    </div>
+    <ul id="videoList"></ul>
+
+    </section>
+
+    <section class="panel" id="prompts">
+      <h2>4) Prompts</h2>
+      <p>Store prompts and copy them quickly for reuse.</p>
+      <div class="quick-add">
+        <button id="addPromptBtn">+ Add Prompt</button>
+        <button id="deletePromptBtn">🗑 Delete</button>
+      </div>
+      <ul id="promptsList"></ul>
+    </section>
+
+    <section class="panel" id="keanna-videos">
+      <h2>5) Videos from Keanna Wong</h2>
+      <ul id="keannaVideosList">
+        <li>
+          <div class="session-box">
+            <a href="https://drive.google.com/file/d/1r46yEpC5AP3V01TxaUEiK5xUxiXymVHh/view" target="_blank" rel="noopener">Session 1</a>
+          </div>
+        </li>
+        <li>
+          <div class="session-box">
+            <a href="https://drive.google.com/file/d/1J6et8ks0iHYMtNaMU8_7SIWWPICoLjif/view" target="_blank" rel="noopener">Session 2</a>
+          </div>
+        </li>
+        <li>
+          <div class="session-box">
+            <a href="https://drive.google.com/file/d/1ClX-H6NZaarYIoISVePecn7q2HUpCIQl/view" target="_blank" rel="noopener">Session 3</a>
+          </div>
+        </li>
+        <li>
+          <div class="session-box">
+            <a href="https://drive.google.com/file/d/1jvfpBsqurWjrQkrS3wfjUhevFdUF6SR5/view" target="_blank" rel="noopener">Session 4</a>
+          </div>
+        </li>
+        <li>
+          <div class="session-box">
+            <a href="https://drive.google.com/file/d/1t5U0zDSREM5KJ1kigBp1HZ3I41QaNOdo/view" target="_blank" rel="noopener">Session 5</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="panel" id="other-important-stuff">
+      <h2>6) Other Important Stuff</h2>
+      <p>Add important documents here that you find useful.</p>
+      <div class="quick-add">
+        <button id="addOtherItemBtn">+ Add</button>
+        <button id="deleteOtherItemBtn">🗑 Delete</button>
+      </div>
+      <ul id="otherItemsList"></ul>
+    </section>
+
+   
+  </main>
+
+  <footer class="footer">
+    <small>Built for internal use — Team Miguel.</small>
+  </footer>
+
+  <!-- Quick API (works only on deployed site) -->
+  <script src="/client/quick.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
